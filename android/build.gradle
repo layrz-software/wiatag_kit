@@ -50,7 +50,7 @@ android {
     }
 
     dependencies {
-        implementation 'com.gurtam:wiatag-kit:1.0.3'
+        implementation 'com.gurtam:wiatag-kit:1.0.6'
         testImplementation 'org.jetbrains.kotlin:kotlin-test'
         testImplementation 'org.mockito:mockito-core:5.0.0'
     }
